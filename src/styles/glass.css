@@ -1,0 +1,140 @@
+/* Authentic iPhone iOS Frosted Glass Primitives */
+
+.ios-glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur-md);
+  -webkit-backdrop-filter: var(--blur-md);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-highlight), var(--glass-shadow-sm);
+}
+
+.ios-glass-thick {
+  background: var(--glass-bg-thick);
+  backdrop-filter: var(--blur-lg);
+  -webkit-backdrop-filter: var(--blur-lg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-highlight), var(--glass-shadow);
+}
+
+.ios-glass-pill {
+  background: var(--glass-bg-pill);
+  backdrop-filter: var(--blur-sm);
+  -webkit-backdrop-filter: var(--blur-sm);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-highlight);
+  border-radius: var(--radius-pill);
+  transition: all 0.28s var(--ease-ios);
+}
+
+.ios-glass-pill:hover {
+  background: var(--glass-bg-pill-active);
+  transform: translateY(-1px);
+}
+
+.ios-glass-pill:active {
+  transform: scale(0.96);
+}
+
+/* Primary & Secondary iOS Action Buttons */
+.btn-ios-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.94rem;
+  letter-spacing: -0.01em;
+  box-shadow: 0 10px 24px rgba(10, 132, 255, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.25s var(--ease-spring), box-shadow 0.25s var(--ease-ios), filter 0.25s ease;
+}
+
+.btn-ios-primary:hover {
+  transform: translateY(-2px) scale(1.015);
+  box-shadow: 0 14px 30px rgba(10, 132, 255, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  filter: brightness(1.06);
+}
+
+.btn-ios-primary:active {
+  transform: scale(0.96);
+}
+
+.btn-ios-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--glass-bg-pill);
+  backdrop-filter: var(--blur-sm);
+  -webkit-backdrop-filter: var(--blur-sm);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-highlight);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform 0.25s var(--ease-spring), background-color 0.25s var(--ease-ios);
+}
+
+.btn-ios-glass:hover {
+  background: var(--glass-bg-pill-active);
+  transform: translateY(-1.5px);
+}
+
+.btn-ios-glass:active {
+  transform: scale(0.95);
+}
+
+/* iOS Dynamic Island Toast */
+.ios-toast {
+  position: fixed;
+  top: calc(16px + var(--safe-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border-radius: var(--radius-pill);
+  background: rgba(12, 16, 28, 0.88);
+  color: #ffffff;
+  backdrop-filter: blur(28px) saturate(200%);
+  -webkit-backdrop-filter: blur(28px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  font-size: 0.88rem;
+  font-weight: 600;
+  max-width: calc(100vw - 32px);
+  animation: dynamicIslandPop 0.42s var(--ease-spring) forwards;
+}
+
+.ios-toast__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-green);
+  box-shadow: 0 0 10px var(--accent-green);
+  flex-shrink: 0;
+}
+
+/* iOS Grabber Pill for Mobile Sheets */
+.ios-sheet-grabber {
+  display: none;
+  width: 40px;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background: rgba(148, 163, 184, 0.45);
+  margin: 10px auto 6px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .ios-sheet-grabber {
+    display: block;
+  }
+}

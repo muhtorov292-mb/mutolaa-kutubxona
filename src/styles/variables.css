@@ -1,0 +1,85 @@
+:root {
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* iOS Spring & Apple Easing */
+  --ease-ios: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Brand & Accent Colors (iOS Vibrancy) */
+  --accent-primary: #0a84ff;
+  --accent-secondary: #5e5ce6;
+  --accent-teal: #30d5c8;
+  --accent-warm: #ff9f0a;
+  --accent-pink: #ff375f;
+  --accent-green: #30d158;
+
+  /* Dark Theme (Default: iOS Spatial Midnight) */
+  --bg-base: #070b14;
+  --bg-gradient-1: rgba(10, 132, 255, 0.34);
+  --bg-gradient-2: rgba(94, 92, 230, 0.32);
+  --bg-gradient-3: rgba(48, 213, 200, 0.22);
+  --bg-gradient-4: rgba(255, 55, 95, 0.16);
+
+  --text-primary: #f5f7ff;
+  --text-secondary: rgba(235, 240, 255, 0.72);
+  --text-muted: rgba(235, 240, 255, 0.48);
+
+  /* iPhone Frosted Glass Surfaces */
+  --glass-bg: rgba(20, 26, 44, 0.56);
+  --glass-bg-hover: rgba(30, 38, 64, 0.72);
+  --glass-bg-thick: rgba(14, 19, 34, 0.78);
+  --glass-bg-pill: rgba(255, 255, 255, 0.08);
+  --glass-bg-pill-active: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-border-strong: rgba(255, 255, 255, 0.26);
+  --glass-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+  --glass-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 4px 16px rgba(0, 0, 0, 0.28);
+  --glass-shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.32);
+
+  --blur-sm: blur(14px) saturate(160%);
+  --blur-md: blur(24px) saturate(185%);
+  --blur-lg: blur(36px) saturate(200%);
+
+  /* Layout & Radii */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  --container-max: 1320px;
+  --nav-height: 74px;
+  --mobile-tab-height: 76px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+[data-theme='light'] {
+  --bg-base: #eef2fb;
+  --bg-gradient-1: rgba(56, 152, 255, 0.32);
+  --bg-gradient-2: rgba(138, 99, 246, 0.25);
+  --bg-gradient-3: rgba(45, 212, 191, 0.24);
+  --bg-gradient-4: rgba(251, 146, 60, 0.18);
+
+  --text-primary: #0f172a;
+  --text-secondary: rgba(15, 23, 42, 0.72);
+  --text-muted: rgba(15, 23, 42, 0.5);
+
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-hover: rgba(255, 255, 255, 0.78);
+  --glass-bg-thick: rgba(255, 255, 255, 0.82);
+  --glass-bg-pill: rgba(15, 23, 42, 0.055);
+  --glass-bg-pill-active: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(255, 255, 255, 0.75);
+  --glass-border-strong: rgba(15, 23, 42, 0.12);
+  --glass-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 20px 50px rgba(30, 58, 138, 0.12), 0 4px 16px rgba(15, 23, 42, 0.06);
+  --glass-shadow-sm: 0 8px 24px rgba(30, 58, 138, 0.09);
+
+  --accent-primary: #007aff;
+  --accent-secondary: #5856d6;
+}

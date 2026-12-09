@@ -1,0 +1,87 @@
+.mobile-tab-bar-wrap {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-tab-bar-wrap {
+    display: block;
+    position: fixed;
+    left: 14px;
+    right: 14px;
+    bottom: calc(12px + var(--safe-bottom));
+    z-index: 950;
+    pointer-events: none;
+  }
+
+  .mobile-tab-bar {
+    pointer-events: auto;
+    height: 66px;
+    padding: 6px 8px;
+    border-radius: 26px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 4px;
+    box-shadow:
+      0 22px 46px rgba(0, 0, 0, 0.42),
+      var(--glass-highlight);
+  }
+
+  .mobile-tab {
+    position: relative;
+    height: 52px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    color: var(--text-muted);
+    transition:
+      transform 0.25s var(--ease-spring),
+      background-color 0.25s var(--ease-ios),
+      color 0.25s ease;
+  }
+
+  .mobile-tab:active {
+    transform: scale(0.9);
+  }
+
+  .mobile-tab.is-active {
+    background: var(--glass-bg-pill-active);
+    color: var(--accent-primary);
+    box-shadow: var(--glass-highlight);
+  }
+
+  .mobile-tab.has-reading {
+    color: var(--accent-green);
+  }
+
+  .mobile-tab__icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+
+  .mobile-tab__label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .mobile-tab__badge {
+    position: absolute;
+    top: -5px;
+    right: -9px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 99px;
+    background: var(--accent-pink);
+    color: #fff;
+    font-size: 0.62rem;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+  }
+}

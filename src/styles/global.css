@@ -1,0 +1,189 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.45s var(--ease-ios), color 0.35s var(--ease-ios);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Custom iOS Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}
+
+/* Ambient Mesh Orbs for True iOS Blur Depth */
+.ambient-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.9;
+  will-change: transform;
+}
+
+.ambient-orb--1 {
+  width: 560px;
+  height: 560px;
+  top: -160px;
+  left: -120px;
+  background: radial-gradient(circle, var(--bg-gradient-1) 0%, transparent 70%);
+  animation: orbFloat1 18s ease-in-out infinite alternate;
+}
+
+.ambient-orb--2 {
+  width: 620px;
+  height: 620px;
+  top: 12%;
+  right: -180px;
+  background: radial-gradient(circle, var(--bg-gradient-2) 0%, transparent 70%);
+  animation: orbFloat2 22s ease-in-out infinite alternate;
+}
+
+.ambient-orb--3 {
+  width: 520px;
+  height: 520px;
+  bottom: -140px;
+  left: 25%;
+  background: radial-gradient(circle, var(--bg-gradient-3) 0%, transparent 70%);
+  animation: orbFloat3 20s ease-in-out infinite alternate;
+}
+
+.ambient-orb--4 {
+  width: 380px;
+  height: 380px;
+  top: 52%;
+  left: -80px;
+  background: radial-gradient(circle, var(--bg-gradient-4) 0%, transparent 70%);
+  animation: orbFloat2 25s ease-in-out infinite alternate-reverse;
+}
+
+/* Main App Container */
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 24px) 24px 64px;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.section-title {
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.section-subtitle {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* Screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: calc(68px + var(--safe-top) + 14px) 16px calc(var(--mobile-tab-height) + var(--safe-bottom) + 32px);
+  }
+
+  .ambient-orb--1 {
+    width: 320px;
+    height: 320px;
+    top: -80px;
+    left: -80px;
+  }
+
+  .ambient-orb--2 {
+    width: 340px;
+    height: 340px;
+    right: -120px;
+  }
+
+  .ambient-orb--3 {
+    width: 300px;
+    height: 300px;
+  }
+}
